@@ -50,7 +50,7 @@ extern "C" {
 /* USER CODE END EM */
 
 /* Exported functions prototypes ---------------------------------------------*/
-void Error_Handler(void);
+
 
 /* USER CODE BEGIN EFP */
 
@@ -113,17 +113,6 @@ void Error_Handler(void);
 #define LED_YELLOW_Pin  GPIO_PIN_1
 #define LED_GREEN_Pin   GPIO_PIN_2
 #define LED_GPIO_Port   GPIOB
-
-#define BUTTON_Pin      GPIO_PIN_13
-#define BUTTON_GPIO_Port GPIOC
-
-#define LED_RED_Pin     LD1_Pin     // GPIO_PIN_0
-#define LED_YELLOW_Pin  LD2_Pin     // GPIO_PIN_7
-#define LED_GREEN_Pin   LD3_Pin     // GPIO_PIN_14
-#define LED_GPIO_Port   GPIOB
-
-#include "stm32f7xx_hal.h"
-
 
 
 
